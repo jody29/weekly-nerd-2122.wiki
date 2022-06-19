@@ -16,7 +16,7 @@
 * [Dept]()
 
 ## Articles
-* [How to improve web performance]()
+* [How to improve web performance](https://github.com/jody29/weekly-nerd-2122/wiki/How-to-improve-web-performance)
 * [Why TypeScript is better than Javascript]()
 * [Why should you use Sass?]()
 
